@@ -1,0 +1,9 @@
+GIC Conference Intelligence prototype — verified local tests
+- 18 public-reference conference edition rows in a separate sourced history table.
+- Event portfolio uses two clearly fictional GIC-sector demonstrations; no PropTech demo.
+- Research interviews, agenda/case studies, faculty briefings, delegate goals, networking and partner ROI are event-scoped.
+- Sourced history CSV import adds editions, blocks duplicate title+year, and requires a source URL.
+- Company matching remains optional and conference-specific; import for event 1 did not alter event 2 targets.
+- Partner-value report, scoped research records and dashboards served successfully over local HTTP.
+- Excel workbook has 24 sheets; dynamic matching formula evaluated with sample data and zero formula errors in inspected ranges.
+- No LinkedIn scraping or message sending. Not enterprise ready or approved for real personal data.
